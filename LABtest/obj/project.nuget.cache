@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "uikCxHbNJm4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\t.tsuruoka\\source\\repos\\LABtest\\LABtest\\LABtest.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\t.tsuruoka\\.nuget\\packages\\microsoft.web.webview2\\1.0.3650.58\\microsoft.web.webview2.1.0.3650.58.nupkg.sha512"
+  ],
+  "logs": []
+}
